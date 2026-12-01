@@ -183,7 +183,7 @@ __metadata:
     stylelint: "npm:^17.15.0"
     stylelint-config-html: "npm:^2.0.0"
     stylelint-config-recommended-scss: "npm:^17.0.1"
-    stylelint-declaration-strict-value: "npm:^1.12.1"
+    stylelint-declaration-strict-value: "npm:^1.13.0"
   languageName: unknown
   linkType: soft
 
@@ -2108,14 +2108,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-declaration-strict-value@npm:^1.12.1":
-  version: 1.12.1
-  resolution: "stylelint-declaration-strict-value@npm:1.12.1"
+"stylelint-declaration-strict-value@npm:^1.13.0":
+  version: 1.13.0
+  resolution: "stylelint-declaration-strict-value@npm:1.13.0"
   dependencies:
     regexp.escape: "npm:^2.0.1"
   peerDependencies:
-    stylelint: ">=16 <=17"
-  checksum: 10c0/a96a9a9f88d10669b9715ec47eb5496437d1cd9e9892bc394ada9e848eef951f945d33d1fe5f91aedfdf2fc13e10122a6488c44d3410df86369b3e708d9b5776
+    stylelint: ">=16 <=18"
+  checksum: 10c0/8c38c3ca1239e7a21a9adf8426fb6dc09a21a3480902926468cb595311586b8fcea71f6f1cb792fdceeb41850d90726229b9b38aa69475cd87900cc358ab0396
   languageName: node
   linkType: hard
 
