@@ -6,7 +6,7 @@
 		"test": "stylelint --config index.js *.scss"
 	},
 	"dependencies": {
-		"postcss-html": "^2.0.0",
+		"postcss-html": "^2.0.1",
 		"stylelint": "^17.15.0",
 		"stylelint-config-html": "^2.0.0",
 		"stylelint-config-recommended-scss": "^17.0.1",
